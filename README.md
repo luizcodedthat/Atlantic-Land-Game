@@ -1,28 +1,28 @@
 # Atlantic Land
 
-Um JRPG ambientado em um Brasil indígena fantasioso, feito para apresentar e ensinar um pouco da cultura indígena enquanto se joga.
+JRPG educativo ambientado em um Brasil indígena fantasioso, criado para apresentar e ensinar a cultura indígena.
 
-**[Jogue no navegador](https://atlantic-land-game.vercel.app)**
+**[Jogar no navegador](https://atlantic-land-game.vercel.app)**
 
-## A história
+## História
 
-Em Atlantic Land, animais e plantas estão desaparecendo. As pessoas foram atrás do poder prometido pelos colonizadores e esqueceram a antiga aliança com as entidades que protegem a natureza.
+Em Atlantic Land, animais e plantas estão desaparecendo. Seduzidos pelo poder prometido pelos colonizadores, os humanos romperam a antiga aliança com as entidades que protegem a natureza.
 
-Você joga como Endir ou Niara, estudantes de um vilarejo. Com um livro antigo e a língua que aprendeu com o avô, seu personagem parte para as ruínas de um templo em busca de Sumé e da Cumadre Fulozinha.
+O jogador escolhe entre Endir e Niara, estudantes de um vilarejo. Com um livro antigo e o conhecimento da língua ancestral herdado do avô, o personagem segue para as ruínas de um templo em busca de Sumé e da Cumadre Fulozinha.
 
 ## Controles
 
 | Tecla | Ação |
 | --- | --- |
-| `W` `A` `S` `D` | Andar |
+| `W` `A` `S` `D` | Mover o personagem |
 | `←` `→` | Girar a câmera |
-| `Enter` | Conversar, interagir e confirmar |
+| `Enter` | Interagir e confirmar |
 | `X` | Cancelar |
-| `Esc` | Abrir o menu, onde também se salva o jogo |
+| `Esc` | Abrir o menu, com a opção de salvar |
 
-## Como rodar no seu computador
+## Como executar localmente
 
-O jogo é um site estático, mas precisa de um servidor local para carregar os arquivos. Com o Node instalado:
+O jogo é um site estático e precisa de um servidor local para carregar os arquivos. Com o Node instalado:
 
 ```bash
 git clone https://github.com/luizcodedthat/Atlantic-Land-Game.git
@@ -30,10 +30,10 @@ cd Atlantic-Land-Game
 npx serve
 ```
 
-Depois, abra no navegador o endereço que aparecer no terminal.
+Em seguida, acesse o endereço exibido no terminal.
 
 ## Sobre o projeto
 
-Desenvolvi o jogo no ensino médio, como bolsista do projeto "Protagonismo, educação e inovação: produção de aplicativos educativos, jogos e modelos didáticos", do programa INOV.EDU (Edital FACEPE 20/2021). Ele é um protótipo, e a última versão é de outubro de 2023.
+O jogo foi desenvolvido por Luiz Eduardo durante o ensino médio, como bolsista do projeto "Protagonismo, educação e inovação: produção de aplicativos educativos, jogos e modelos didáticos", vinculado ao programa INOV.EDU (Edital FACEPE 20/2021). Trata-se de um protótipo, com a última versão publicada em outubro de 2023.
 
-Foi feito com o [RPG Paper Maker](http://rpg-paper-maker.com). A engine é proprietária e segue a licença do autor dela.
+Foi produzido com o [RPG Paper Maker](http://rpg-paper-maker.com), engine proprietária com licença própria.
